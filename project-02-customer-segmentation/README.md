@@ -111,8 +111,7 @@ This project analyses a company's customer base of 500 individuals collected in 
 
 ## 🖼️ Dashboard Preview
 
-> *Screenshot of the Power BI dashboard — add image here after export.*  
-> Place exported dashboard images in the [`assets/`](./assets/) folder and update this section.
+>  [[Dashboard](./assets/PowerBi Dashboard.png)) 
 
 ---
 
